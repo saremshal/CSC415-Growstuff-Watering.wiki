@@ -5,6 +5,6 @@
 * You can also edit the day you last watered the plant and the application will calculate when you should water it next and make the appropriate adjustments to your checklist.
 * There are a few accounts available for you for testing this app
     * Available Accounts: 
-   * {User: test1, Password: password1}
-   * {User: test2, Password: password2}
-   * {User: test3, Password: password3}
+        * {User: test1, Password: password1}
+        * {User: test2, Password: password2}
+        * {User: test3, Password: password3}
