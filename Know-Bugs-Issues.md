@@ -1,0 +1,6 @@
+* The notification mailing is currently not implemented due to TCNJ’s firewall and how it blocks outgoing email messages from the server
+* Adding/Removing a plant is not fully implemented at the moment due to a known issue with postgresQL, active_median, and growstuff. The effects of this issue prevent any adding, editing, or removing of plants in the database. After attempting to solve the issue, it’s fix seems much more complex than my current skill set would be capable of. The issue has been documented here  https://github.com/Growstuff/growstuff/issues/1757 .
+    * For testing purposes, I have filled the database with plants to the checklist due to this issue.
+* The checklist currently has a 1:1 ratio for saving a checklist tick/untick. This can make larger checklists very annoying to use and is not great UI design. Ideally what I would have liked to done was to have all the ticks for each object saved when the save button is pressed. However doing this seems to be more complicated than anticipated, hence why it is not in this current iteration of the design.
+* There is currently no message that shows up when a checklist is empty to let the user know why it is empty
+    * Reason being they do not have any crops registered for a checklist
