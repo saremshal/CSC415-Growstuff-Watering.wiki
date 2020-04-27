@@ -12,15 +12,15 @@
 * How do they determine which code is accepted?
     * When a developer has submitted a pull request, the community will analyze their code. From there the community will give their feedback if they see any glaring issues. Once the code has been reviewed and no issues have been discovered, then the pull request will be accepted and merged with the “dev” branch.
 * Steps to take in order to have code accepted (Summary)
-1. Utilize Extreme Programming and get a partner
-2. Interact with the Community
-3. Raise an issue that you are going to work on a feature
-4. Fork the Project
-5. Develop your feature
-6. Make a pull request to “dev”
-    a. Case 1) Pull Request is given feedback
-        i. Add feedback to project
-        ii. Repeat step 6
-    b. Case 2) Pull Request is accepted
-        i. Feature is merged with dev
-        ii. Congratulations, you successfully contributed to the application!
+    * Utilize Extreme Programming and get a partner
+    * Interact with the Community
+    * Raise an issue that you are going to work on a feature
+    * Fork the Project
+    * Develop your feature
+    * Make a pull request to “dev”
+        * Case 1) Pull Request is given feedback
+            *  Add feedback to project
+            * Repeat step 6
+        * Case 2) Pull Request is accepted
+            * Feature is merged with dev
+            * Congratulations, you successfully contributed to the application!
